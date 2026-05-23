@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>SaaS Billing Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1 class="title">💼 SaaS Billing Portal</h1>
+    <p class="subtitle">Choose your perfect plan</p>
+
+    <div class="cards">
+
+      <div class="card">
+        <h2>Starter</h2>
+        <p>$10 / month</p>
+        <button onclick="selectPlan('Starter',10)">Select</button>
+      </div>
+
+      <div class="card highlight">
+        <h2>Pro</h2>
+        <p>$25 / month</p>
+        <button onclick="selectPlan('Pro',25)">Select</button>
+      </div>
+
+      <div class="card">
+        <h2>Enterprise</h2>
+        <p>$50 / month</p>
+        <button onclick="selectPlan('Enterprise',50)">Select</button>
+      </div>
+
+    </div>
+
+    <div class="bill-box">
+      <h2>🧾 Billing Summary</h2>
+      <p id="bill">No plan selected</p>
+    </div>
+
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Confirm Purchase</h2>
+      <p id="modalText"></p>
+
+      <button onclick="confirmPurchase()">Confirm</button>
+      <button class="cancel" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
